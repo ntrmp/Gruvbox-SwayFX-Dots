@@ -8,6 +8,15 @@ This includes:
 - kitty theme
 - fastfetch
 -------------------------------------
+for this to work you need:
+- swayfx
+- wofi
+- swaync
+- kitty
+- librewolf
+- fastfetch
+- vesktop
+-------------------------------------
 
 enjoy <3
 
