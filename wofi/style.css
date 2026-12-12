@@ -1,0 +1,67 @@
+/* Gruvbox Material Dark Medium wofi */
+
+* {
+    font-family: "Iosevka Nerd Font Mono";
+    font-size: 12px;
+    color: #d4be98;
+    border-radius: 0;
+    outline: none;
+    box-shadow: none;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+    background-image: none;
+}
+
+window {
+    background-color: #282828;
+    border: 2px solid #d8a657;
+}
+
+#outer-box {
+    margin: 10px;
+    background-color: #282828;
+    border: 1px solid #7c6f64;
+}
+
+#input {
+    margin: 0;
+    padding: 9px 10px;
+    background-color: #32302f;
+    color: #ddc7a1;
+    border: 1px solid #7c6f64;
+    caret-color: #ddc7a1;
+}
+
+#input:focus {
+    border: 1px solid #d8a657;
+}
+
+#scroll {
+    margin: 0;
+    border: none;
+}
+
+#inner-box {
+    margin: 4px;
+}
+
+#entry {
+    margin: 1px 0;
+    padding: 6px 8px;
+    background-color: #282828;
+    border: none;
+}
+
+#entry:selected {
+    background-color: #d8a657;
+}
+
+#text {
+    margin: 0;
+    color: #d4be98;
+}
+
+#entry:selected #text,
+#text:selected {
+    color: #282828;
+}
